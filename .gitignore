@@ -1,0 +1,8 @@
+/vendor/
+/runtime/
+/web/assets/
+/.env
+.DS_Store
+.idea/
+/tests/_output/
+/yii
